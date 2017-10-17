@@ -1,9 +1,9 @@
 # Lab member pages
 
 ## The layout
-The entire page has two columns. The narrower one on the left holds an image for the paper (typically just the journal cover, but eventually we may switch to using figures) and metadata.
+The entire page has two columns. The narrower one on the left holds a picture of the person and metadata.
 
-In the wide right hand column, the paper title and citation (with authors in the lab automatically linked to their member pages) show up at the top of the page. To the right of the title, we have an altmetric donut as long as the paper has a DOI. Below the title, donut, and citation is a horizontal rule separating these elements from the rest of the page. Below the break, there is the page's content. Typically we include the abstract from the paper.
+In the wide right hand column, the lab member's name, title, department, and bio blurb show up at the top of the page. Underneath those elements are a horizontal rule, below which are automated lists of projects on which the member contributes, papers on which the member was an author, presentations which the member gave, and posters.
 
 ## The code
 
