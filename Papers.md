@@ -40,7 +40,7 @@ In the wide right hand column, the paper title and citation (with authors in the
 - category: Always `papers`.
 - projects: A list of the projects this paper is related to. Use the project `handle`.
     - e.g., `projects: [physics-learning]`
-- tags: A list of relevant metadata tags for the project.
+- tags: A list of relevant metadata tags for the paper.
     - The tags `preprint`, `correspondence`, and `chapter` will show up before the title of the paper on the homepage, the Papers page, and the paper's page.
     - e.g., `tags: [preprint, meta-analysis]`
 
