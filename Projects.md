@@ -1,7 +1,7 @@
 # Project pages
 
 ## The layout
-The project title and tagline show up at the top of the page, with a horizontal rule separating these elements from the rest of the page. Below the break, there are two columns. The narrower one on the left holds an image for the project, the funding information, a list of contributors, and possibly other metadata at some point. The wider column on the right contains the page's content.
+The project title and tagline show up at the top of the page, with a horizontal rule separating these elements from the rest of the page. Below the break, there are two columns. The narrower one on the left holds an image for the project, the funding information, a list of contributors, and possibly other metadata at some point. The wider column on the right contains the page's content. Lists of papers, presentations, and posters associated with the project will be automatically populated below another horizontal rule.
 
 ## The code
 
