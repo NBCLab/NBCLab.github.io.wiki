@@ -8,6 +8,7 @@ The entire page has two columns. Each column has boxes (one box per person). Eac
 Check out [this template](https://github.com/NBCLab/NBCLab.github.io/blob/master/team/_posts/template.md).
 
 ### The header
+```
 ---
 layout: member
 title: Full Name
@@ -31,6 +32,7 @@ impactstory:
 scholar:
 site: A link
 twitter: Your username
+```
 
 ### Content
 
